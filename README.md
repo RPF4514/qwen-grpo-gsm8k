@@ -11,7 +11,7 @@ Intervals use question-level paired bootstrap resampling with 2,000 draws and se
 
 ## Restore and reproduce
 
-Download the assets from [experiment-v1.0](https://github.com/RPF4514/qwen-grpo-gsm8k/releases/tag/experiment-v1.0). Keep `SHA256SUMS` alongside them and run `shasum -a 256 -c SHA256SUMS` or `sha256sum -c SHA256SUMS` before extracting.
+Download `Qwen-complete-backup.tgz` from [experiment-v1.0-archive](https://github.com/RPF4514/qwen-grpo-gsm8k/releases/tag/experiment-v1.0-archive). Verify it with `Qwen-complete-backup.tgz.sha256` from this repository, then extract it. The inner `SHA256SUMS` covers these three packages.
 
 | Asset | Contents |
 |---|---|
