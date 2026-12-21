@@ -1,0 +1,12 @@
+{
+ "model":"Qwen/Qwen2.5-1.5B-Instruct",
+ "dataset":"openai/grade-school-math",
+ "seed":42, "val":500, "sft":3000, "grpo":1000,
+ "instruction":"Show your work. End with a separate line: #### <number>",
+ "format_weight":0.1,
+ "hardware_target":"Alibaba Cloud A10 24GB",
+ "cloud_authorized":false,
+ "sft_options":{"lr":0.0001,"epochs":1,"max_length":1024,"micro_batch":1,"gradient_accumulation":16},
+ "lora":{"r":16,"alpha":32,"dropout":0,"targets":["q_proj","v_proj"]},
+ "grpo_options":{"lr":0.000005,"num_generations":4,"temperature":0.8,"top_p":0.95,"max_completion_length":384,"beta":0,"questions_per_update":4}
+}

@@ -1,0 +1,6 @@
+# Candidate stack, Python 3.11. CUDA-enabled PyTorch from cloud image.
+trl==0.23.1
+transformers==4.56.2
+peft==0.17.1
+datasets==4.1.1
+accelerate==1.10.1
